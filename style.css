@@ -1,0 +1,102 @@
+
+* {
+    list-style-type: none;
+    margin: 0;
+   
+  }
+  
+ 
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px;
+    background-color: antiquewhite;
+  }
+  
+  .fa-brands {
+    font-size: 1.7rem;
+    padding-left: 31px;
+  }
+  
+  .mid ul {
+    display: flex;
+    gap: 25px;
+    font-size: larger;
+    flex-wrap: wrap;
+  }
+  
+  .end {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-right: 31px;
+  }
+  
+  .end b {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  .fa-user {
+    font-size: x-large;
+  }
+  .fa-bars{
+    display: none;
+    font-size: larger;
+  }
+  
+  
+  @media only screen and (max-width: 600px) {
+    .mid ul {
+      display: none;
+    }
+  
+    .fa-bars {
+      display: block;
+    }
+  
+    .fa-user {
+      display: none;
+    }
+  }
+  
+  
+  @media only screen and (min-width: 600px) {
+   
+  
+    .mid ul li {
+      display: none;
+    }
+  
+  
+  
+    .fa-bars {
+      display: block;
+    }
+  
+    .fa-user {
+      display: none;
+    }
+  }
+
+  
+ 
+  @media only screen and (min-width: 992px) {
+    .mid ul li {
+      display: block; 
+    }
+  
+    .fa-bars {
+      display: none;
+    }
+  
+    .fa-user {
+      display: block;
+    }
+  }
+  
+  
+  
